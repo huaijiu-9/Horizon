@@ -27,7 +27,7 @@ window.PORTFOLIO_DATA = {
       summary: "从夏日气泡概念出发，建立覆盖主视觉、H5、包装、传播与周边的活动视觉系统。",
       scope: ["创意概念", "KV 系统", "H5", "包装延展"],
       proof: "15 个视觉触点",
-      href: "活动视觉设计/FANTA/case-study/public/index.html"
+      href: "fanta/public/index.html"
     },
     winter: {
       name: "黑胶转冬，暖声环绕",
