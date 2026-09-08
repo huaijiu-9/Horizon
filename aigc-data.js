@@ -25,5 +25,23 @@ window.AIGC_GALLERIES = {
       "ComfyUI_00068_.png", "ComfyUI_00066_.png", "ComfyUI_00051_.png", "ComfyUI_00032_.png",
       "ComfyUI_00018_.png", "ComfyUI_00017_.png", "ComfyUI_00011_.png", "ComfyUI_00007_.png", "ComfyUI_00003_.png"
     ]
+  },
+  ink: {
+    label: "水墨角色",
+    base: "AIGC视觉创作/角色设计/水墨/",
+    files: [
+      "1.jpeg", "2.jpeg", "3.jpeg", "4.jpeg", "5.jpeg", "6.jpeg", "7.jpeg", "8.jpeg",
+      "9.jpeg", "10.jpeg", "11.jpeg", "12.jpeg", "13.jpeg", "14.jpeg", "15.jpeg"
+    ]
+  },
+  scenes: {
+    label: "场景探索",
+    itemDescription: "视觉作品",
+    base: "AIGC视觉创作/场景/",
+    files: [
+      "1.jpeg", "2.jpeg", "3.jpeg", "4.jpeg", "5.jpeg", "6.jpeg", "7.jpeg", "8.jpeg",
+      "9.png", "10.jpeg", "11.jpeg", "12.png", "13.png", "14.png", "15.png", "16.png",
+      "17.png", "18.png", "19.png", "20.png"
+    ]
   }
 };

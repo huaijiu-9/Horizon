@@ -723,6 +723,14 @@ a:focus-visible, button:focus-visible, [data-lightbox]:focus-visible { outline: 
 .image-wall img { transition: transform .65s var(--ease), filter .3s ease; }
 .image-wall figure:hover img { transform: scale(1.02); }
 .image-wall figcaption { padding: 10px 12px 14px; color: var(--muted); font: 500 9px/1.4 var(--mono); }
+.image-wall--landscape { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; columns: auto; }
+.image-wall--landscape figure { margin: 0; }
+.image-wall--landscape img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.scene-exploration { color: var(--paper); background: #11110f; }
+.scene-exploration .section-label, .scene-exploration .chapter-heading__side { color: #a7a298; }
+.scene-exploration .section-label strong { color: var(--signal); }
+.scene-wall figure { border: 1px solid rgba(255,255,255,.12); }
+.scene-wall figcaption { color: #aaa59b; border-top: 1px solid rgba(255,255,255,.1); }
 
 .lightbox { width: 100vw; height: 100svh; max-width: none; max-height: none; padding: 0; border: 0; background: rgba(5,5,5,.95); color: white; }
 .lightbox::backdrop { background: rgba(0,0,0,.92); }
@@ -833,6 +841,7 @@ a:focus-visible, button:focus-visible, [data-lightbox]:focus-visible { outline: 
   [data-page="aigc-visual"] .gallery-tabs { gap: 8px; margin-bottom: 38px; }
   [data-page="aigc-visual"] .gallery-tabs button { flex: 1 1 auto; min-height: 46px; padding: 13px 16px; font-size: 13px; }
   .image-wall { columns: 1; }
+  .image-wall--landscape { grid-template-columns: 1fr; }
   .lightbox__stage { padding: 44px 10px 58px; }
   .edit-hotzone { width: 72px; height: 54px; }
   .edit-panel { flex-wrap: wrap; width: 190px; }

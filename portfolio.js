@@ -24,7 +24,7 @@ function portfolioRuntime() {
       const image = document.createElement("img");
       const caption = document.createElement("figcaption");
       image.src = group.base + file;
-      image.alt = `${group.label} 角色视觉探索 ${String(index + 1).padStart(2, "0")}`;
+      image.alt = `${group.label} ${group.itemDescription || "角色视觉探索"} ${String(index + 1).padStart(2, "0")}`;
       image.loading = index < 4 ? "eager" : "lazy";
       image.dataset.lightbox = "";
       image.dataset.caption = `${group.label} · ${String(index + 1).padStart(2, "0")}`;
@@ -119,12 +119,13 @@ function portfolioRuntime() {
   document.querySelectorAll("[data-gallery-filter]").forEach((button) => {
     button.addEventListener("click", () => {
       const target = button.dataset.galleryFilter;
-      document.querySelectorAll("[data-gallery-filter]").forEach((item) => {
+      const gallerySection = button.closest(".chapter") || document;
+      gallerySection.querySelectorAll("[data-gallery-filter]").forEach((item) => {
         const active = item === button;
         item.classList.toggle("is-active", active);
         item.setAttribute("aria-selected", String(active));
       });
-      document.querySelectorAll("[data-gallery-panel]").forEach((panel) => {
+      gallerySection.querySelectorAll("[data-gallery-panel]").forEach((panel) => {
         panel.hidden = panel.dataset.galleryPanel !== target;
       });
       refreshLightboxItems();

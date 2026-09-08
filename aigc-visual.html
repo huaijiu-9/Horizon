@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#0b0b0a" />
-    <meta name="description" content="AI 短片、3D CG、Q 版人物与二次元角色视觉创作专题。" />
+    <meta name="description" content="AI 短片、角色概念、水墨角色与场景探索视觉创作专题。" />
     <title>AIGC 视觉实验 | 视觉设计作品集</title>
     <link rel="stylesheet" href="portfolio.css" />
     <script src="portfolio-data.js" defer></script>
@@ -18,8 +18,8 @@
 
     <header class="site-header">
       <a class="brand" href="index.html"><span class="brand__dot" aria-hidden="true"></span>作品集 / AIGC</a>
-      <nav class="nav-links" aria-label="AIGC 专题导航"><a href="#films">AI 短片</a><a href="#concept">角色概念</a><a href="#characters">角色探索</a><a href="index.html#work">全部项目</a></nav>
-      <span class="header-meta">Film · Character · Visual Exploration</span>
+      <nav class="nav-links" aria-label="AIGC 专题导航"><a href="#films">AI 短片</a><a href="#concept">角色概念</a><a href="#characters">角色探索</a><a href="#scenes">场景探索</a><a href="index.html#work">全部项目</a></nav>
+      <span class="header-meta">Film · Character · Scene Exploration</span>
       <button class="menu-toggle" type="button" aria-label="打开菜单" aria-expanded="false">Menu</button>
     </header>
 
@@ -33,8 +33,8 @@
           <p class="eyebrow">04 / AIGC Visual Creation</p>
           <h1 id="aigc-title" data-edit-id="aigc-hero-title">不止生成画面，<br /><em>更要创造世界。</em></h1>
           <div class="page-intro__bottom">
-            <p data-edit-id="aigc-hero-copy">AIGC 不只是画面生成，而是从概念、风格、角色到镜头节奏的一次完整视觉组织。本专题收录 4 支 AI 短片、2 组完整角色概念与 55 张角色探索，展示从世界观建构、人物拆解到动态叙事的跨度。</p>
-            <div class="page-intro__meta"><span>4 AI Films</span><span>2 Concept Characters</span><span>55 Character Studies</span><span>3 Visual Directions</span></div>
+            <p data-edit-id="aigc-hero-copy">AIGC 不只是画面生成，而是从概念、风格、角色到镜头节奏的一次完整视觉组织。本专题收录 4 支 AI 短片、2 组完整角色概念、70 张角色探索与 20 张场景探索，展示从世界观建构、人物拆解到动态叙事的跨度。</p>
+            <div class="page-intro__meta"><span>4 AI Films</span><span>2 Concept Characters</span><span>70 Character Studies</span><span>20 Scene Studies</span></div>
           </div>
         </div>
       </section>
@@ -234,16 +234,28 @@
         <div class="page-shell">
           <div class="chapter-heading reveal">
             <div class="section-label"><strong>03</strong>Character Studies</div>
-            <div><h2 id="characters-title" data-edit-id="aigc-characters-title">同一个“角色”，<br />可以有多少种生命？</h2><p class="chapter-heading__side" data-edit-id="aigc-characters-copy">角色探索按 3D CG、Q 版人物与二次元三个方向整理。重点不在堆叠风格，而是观察轮廓、材质、服装、表情与场景如何共同构成角色身份。</p></div>
+            <div><h2 id="characters-title" data-edit-id="aigc-characters-title">同一个“角色”，<br />可以有多少种生命？</h2><p class="chapter-heading__side" data-edit-id="aigc-characters-copy">角色探索按 3D CG、Q 版人物、二次元与水墨四个方向整理。重点不在堆叠风格，而是观察轮廓、材质、服装与表情如何共同构成角色身份。</p></div>
           </div>
           <div class="gallery-tabs" role="tablist" aria-label="角色作品分类">
             <button class="is-active" type="button" role="tab" aria-selected="true" data-gallery-filter="3d">3D CG · 20</button>
             <button type="button" role="tab" aria-selected="false" data-gallery-filter="chibi">Q 版人物 · 15</button>
             <button type="button" role="tab" aria-selected="false" data-gallery-filter="anime">二次元 · 20</button>
+            <button type="button" role="tab" aria-selected="false" data-gallery-filter="ink">水墨 · 15</button>
           </div>
           <div class="image-wall" data-gallery-panel="3d" aria-label="3D CG 角色作品"></div>
           <div class="image-wall" data-gallery-panel="chibi" aria-label="Q 版人物作品" hidden></div>
           <div class="image-wall" data-gallery-panel="anime" aria-label="二次元角色作品" hidden></div>
+          <div class="image-wall image-wall--landscape" data-gallery-panel="ink" aria-label="水墨角色作品" hidden></div>
+        </div>
+      </section>
+
+      <section class="chapter scene-exploration" id="scenes" aria-labelledby="scenes-title">
+        <div class="page-shell">
+          <div class="chapter-heading reveal">
+            <div class="section-label"><strong>04</strong>Scene Studies</div>
+            <div><h2 id="scenes-title" data-edit-id="aigc-scenes-title">从一个镜头，<br />走进一整座世界。</h2><p class="chapter-heading__side" data-edit-id="aigc-scenes-copy">场景探索独立于角色风格实验，聚焦空间尺度、光影氛围、色彩节奏与叙事线索，让环境本身成为故事发生的理由。</p></div>
+          </div>
+          <div class="image-wall image-wall--landscape scene-wall" data-gallery-panel="scenes" aria-label="AIGC 场景探索作品"></div>
         </div>
       </section>
 
@@ -252,7 +264,7 @@
       </section>
     </main>
 
-    <footer class="site-footer"><span>AIGC Visual Lab</span><span>Film · Concept · 3D CG · Chibi · Anime</span><a href="index.html">Portfolio home ↑</a></footer>
+    <footer class="site-footer"><span>AIGC Visual Lab</span><span>Film · Concept · Character · Ink · Scene</span><a href="index.html">Portfolio home ↑</a></footer>
     <dialog class="lightbox" aria-label="作品大图预览"><button class="lightbox__close" type="button" aria-label="关闭预览">×</button><div class="lightbox__stage"><img src="" alt="" /></div><p class="lightbox__caption"></p></dialog>
     <div class="edit-hotzone" aria-label="页面编辑工具"><div class="edit-panel"><button class="edit-toggle" type="button" aria-pressed="false">编辑</button><button class="edit-save" type="button">保存</button><button class="edit-export" id="exportHtml" type="button" onclick="portfolioExport()">导出 HTML</button><span class="edit-status" aria-live="polite"></span></div></div>
   </body>

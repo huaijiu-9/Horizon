@@ -47,10 +47,10 @@ window.PORTFOLIO_DATA = {
     },
     aigc: {
       name: "AIGC Visual Lab",
-      type: "AI 短片 + AI 角色设计",
-      summary: "从叙事短片到角色风格探索，持续测试生成式视觉在镜头、情绪与形象塑造中的可能性。",
-      scope: ["AI 短片", "3D CG", "Q 版角色", "二次元角色"],
-      proof: "4 支短片 · 55 张角色探索",
+      type: "AI 短片 + AI 角色与场景设计",
+      summary: "从叙事短片、角色风格到场景氛围，持续测试生成式视觉在镜头、情绪、形象与世界塑造中的可能性。",
+      scope: ["AI 短片", "角色探索", "水墨风格", "场景探索"],
+      proof: "4 支短片 · 70 张角色 · 20 张场景",
       href: "aigc-visual.html"
     }
   }
