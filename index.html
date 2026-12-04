@@ -1,215 +1,1039 @@
 <!doctype html>
-<html lang="zh-CN" data-edit-version="v2-zh-primary">
+<html lang="zh-CN">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#0b0b0a" />
-    <meta name="description" content="AIGC 视觉设计、UI/UX 产品设计、活动视觉与原创 IP 作品集。" />
-    <title>视觉设计作品集 2026</title>
-    <link rel="stylesheet" href="portfolio.css" />
-    <script src="portfolio-data.js" defer></script>
-    <script src="portfolio.js" defer></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="方鑫海 · 品牌视觉与创意设计师作品集（2026）— 现代东方品牌全案、品牌整合活动视觉、原创品牌 IP、动态影像与 UI 产品设计。"
+    />
+    <title>方鑫海 · 品牌视觉与创意作品集 2026</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=JetBrains+Mono:wght@400;500&family=Noto+Serif+SC:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./shared/tokens.css" />
+    <link rel="stylesheet" href="./home.css" />
   </head>
-  <body data-page="portfolio-home" data-export-name="portfolio-home-edited.html">
-    <a class="skip-link" href="#main">跳到主要内容</a>
-    <div class="grain" aria-hidden="true"></div>
-    <div class="scroll-progress" aria-hidden="true"><span class="scroll-progress__bar"></span></div>
+  <body id="top">
+    <!-- 1. Sticky Obsidian Glass Navigation -->
+    <header class="site-nav">
+      <div class="home-shell site-nav__inner">
+        <a class="site-nav__brand" href="#top" aria-label="方鑫海作品集首页">
+          <span class="site-nav__monogram">FXH</span>
+          <span class="site-nav__name">方鑫海</span>
+          <span class="site-nav__divider" aria-hidden="true"></span>
+          <span class="site-nav__sub">BRAND VISUAL PORTFOLIO</span>
+        </a>
 
-    <header class="site-header">
-      <a class="brand" href="#top" aria-label="返回首页顶部">
-        <span class="brand__dot" aria-hidden="true"></span>
-        <span data-bind="profile.name">方鑫海</span> · 作品集
-      </a>
-      <nav class="nav-links" aria-label="主要导航">
-        <a href="#profile">关于</a>
-        <a href="#work">项目</a>
-        <a href="#contact">联系</a>
-      </nav>
-      <span class="header-meta">AIGC Visual Design · 2026</span>
-      <button class="menu-toggle" type="button" aria-label="打开菜单" aria-expanded="false">Menu</button>
-    </header>
+        <nav class="site-nav__links" aria-label="主导航">
+          <a class="is-active" href="#works">精选全案</a>
+          <a href="#motion">动态影像</a>
+          <a href="#ui-design">UI 设计</a>
+          <a href="#explorations">其他探索</a>
+        </nav>
 
-    <main id="main">
-      <section class="hero" id="top" aria-labelledby="hero-title">
-        <div class="hero__orbit" aria-hidden="true">
-          <figure class="hero__visual hero__visual--a"><img src="活动视觉设计/FANTA/主KV.png" alt="" /></figure>
-          <figure class="hero__visual hero__visual--b"><img src="IP设计/web-assets/purple-li-portrait-clean.png" alt="" /></figure>
-          <figure class="hero__visual hero__visual--c"><img src="Horizon/UI部分/首页.png" alt="" /></figure>
-          <figure class="hero__visual hero__visual--d"><img src="AIGC视觉创作/角色设计/3D CG/456ec228c57affbd0780889825c1d590.png" alt="" /></figure>
-        </div>
-        <div class="hero__shade" aria-hidden="true"></div>
-        <div class="hero__content">
-          <div class="hero__index home-section-index">
-            <strong>00</strong>
-            <span>Visual portfolio</span>
-          </div>
-          <h1 class="hero__title home-section-title" id="hero-title" data-edit-id="home-hero-title">
-            视觉有系统，<br /><span class="signal">创意有回响。</span>
-          </h1>
-          <div class="hero__side">
-            <p class="eyebrow" data-edit-id="home-hero-role" data-bind="profile.title">AIGC 视觉设计师 / AI Visual Creative</p>
-            <p data-edit-id="home-hero-tagline" data-bind="profile.tagline">在产品逻辑、品牌视觉与生成式影像之间，构建既清晰又有想象力的视觉体验。</p>
-            <a class="text-link" href="#work">浏览项目 <span aria-hidden="true">→</span></a>
-          </div>
-        </div>
-      </section>
-
-      <div class="ticker" aria-hidden="true">
-        <div class="ticker__track">
-          <span>Product Experience</span><span>Campaign Visual</span><span>Original IP</span><span>AI Film</span><span>Character Design</span>
-          <span>Product Experience</span><span>Campaign Visual</span><span>Original IP</span><span>AI Film</span><span>Character Design</span>
+        <div class="site-nav__archive">
+          <span class="site-nav__pulse" aria-hidden="true"></span>
+          <span>ARCHIVE · 2026</span>
         </div>
       </div>
+    </header>
 
-      <section class="manifesto page-shell" id="profile" aria-labelledby="profile-title">
-        <div class="manifesto__rail home-section-index reveal">
-          <strong>01</strong>
-          <span>Profile / Positioning</span>
-        </div>
-        <div class="manifesto__copy reveal">
-          <h2 class="home-section-title" id="profile-title" data-edit-id="home-profile-title">让系统有秩序，<br /><span class="signal">让想象有落点。</span></h2>
-          <div class="manifesto__body">
-            <p data-edit-id="home-profile-bio-1" data-bind="profile.bio.0">我关注 AIGC 如何真正进入视觉创作流程，而不只是生成一张好看的图片。</p>
-            <p data-edit-id="home-profile-bio-2" data-bind="profile.bio.1">作品覆盖 UI/UX 产品体验、活动 KV 与运营视觉、原创 IP，以及 AI 角色与动态影像。</p>
-            <p data-edit-id="home-profile-bio-3" data-bind="profile.bio.2">我擅长把复杂内容整理成清晰的系统，再用具有记忆点的视觉语言让它被看见。</p>
-            <p data-edit-id="home-profile-note">当前作品集围绕四条能力主线展开，每个项目都保留真实素材、完整触点与可进入的深度页面。</p>
+    <main>
+      <!-- 2. Split-Cinema Hero -->
+      <section class="hero" aria-labelledby="heroTitle">
+        <div class="hero__glow" aria-hidden="true"></div>
+        <div class="home-shell hero__grid">
+          <div class="hero__copy">
+            <p class="hero__eyebrow">BRAND VISUAL &amp; CREATIVE DIRECTION · 2026</p>
+            <h1 class="hero__title" id="heroTitle">
+              系统构建品牌，<br />创意落地真实世界。
+            </h1>
+            <p class="hero__subtitle-en">Brand Identity, Campaign &amp; Kinetic Craft</p>
+            <p class="hero__lead">
+              专注品牌视觉识别与视觉系统、整合营销活动视觉，以及原创 IP 与品牌动态影像。每一项提案均从策略母题出发，延展至全媒介视觉语言、材质工艺与实物摄影呈现。
+            </p>
+
+            <div class="hero__actions">
+              <a class="btn-alabaster" href="#works">浏览全部全案 ↓</a>
+              <a class="btn-hairline" href="./cases/weishi-brand/index.html">进入 01 未时全案 ↗</a>
+            </div>
+
+            <dl class="hero__stats" aria-label="作品集核心维度">
+              <div class="hero__stat">
+                <dt>05</dt>
+                <dd>核心视觉板块</dd>
+              </div>
+              <div class="hero__stat">
+                <dt>06</dt>
+                <dd>完整视觉提案</dd>
+              </div>
+              <div class="hero__stat">
+                <dt>09</dt>
+                <dd>有声影像作品</dd>
+              </div>
+              <div class="hero__stat">
+                <dt>2026</dt>
+                <dd>精选作品志</dd>
+              </div>
+            </dl>
+          </div>
+
+          <!-- Interactive 5-Case Cinema Stage -->
+          <div class="hero-stage" id="heroStage" aria-label="精选全案视窗预览">
+            <div class="stage-viewport">
+              <div class="stage-counter" aria-live="polite">
+                <span class="stage-counter__dot" aria-hidden="true"></span>
+                <span id="stageCounterText">01 / 05 · BRAND IDENTITY</span>
+              </div>
+
+              <a
+                class="stage-slide is-active"
+                href="./cases/weishi-brand/index.html"
+                aria-hidden="false"
+              >
+                <img
+                  src="./cases/weishi-brand/assets/01-hero-family.webp?v=11"
+                  alt="01 未时 WEISHI 现代东方植物香氛品牌全案主视觉"
+                />
+                <div class="stage-slide__caption">
+                  <div>
+                    <h2 class="stage-slide__title">01 · 未时 WEISHI 品牌全案</h2>
+                    <p class="stage-slide__sub">现代东方植物香氛 · 日影窗棂印、洞石宣棉包装与空间 SI</p>
+                  </div>
+                  <span class="stage-slide__cta">探索全案 ↗</span>
+                </div>
+              </a>
+
+              <a
+                class="stage-slide"
+                href="./cases/netease-winter/index.html"
+                aria-hidden="true"
+                tabindex="-1"
+              >
+                <img
+                  src="./cases/netease-winter/assets/kv-main.webp"
+                  alt="02A 网易云音乐黑胶转冬暖声环绕活动主视觉"
+                />
+                <div class="stage-slide__caption">
+                  <div>
+                    <h2 class="stage-slide__title">02A · 网易云音乐《黑胶转冬，暖声环绕》</h2>
+                    <p class="stage-slide__sub">暖冬黑胶企划 · 暖红声轨 KV、端内链路与黑胶实体周边</p>
+                  </div>
+                  <span class="stage-slide__cta">探索全案 ↗</span>
+                </div>
+              </a>
+
+              <a
+                class="stage-slide"
+                href="./cases/fanta-summer/index.html"
+                aria-hidden="true"
+                tabindex="-1"
+              >
+                <img
+                  src="./cases/fanta-summer/assets/kv-main.webp"
+                  alt="02B FANTA 夏日快乐实验室活动主视觉"
+                />
+                <div class="stage-slide__caption">
+                  <div>
+                    <h2 class="stage-slide__title">02B · FANTA《夏日快乐实验室》</h2>
+                    <p class="stage-slide__sub">橙蓝波普撞色 · 多比例海报、15s 声画短片与 4 款实用周边</p>
+                  </div>
+                  <span class="stage-slide__cta">探索全案 ↗</span>
+                </div>
+              </a>
+
+              <a
+                class="stage-slide"
+                href="./cases/brand-ip/index.html"
+                aria-hidden="true"
+                tabindex="-1"
+              >
+                <img
+                  src="./cases/brand-ip/assets/pl-scene-dusk-ready.webp"
+                  alt="03A 品牌 IP 全案 紫笠 Purple Li 与 星芽 XINGYA"
+                />
+                <div class="stage-slide__caption">
+                  <div>
+                    <h2 class="stage-slide__title">03A · 品牌 IP 全案（紫笠 &amp; 星芽）</h2>
+                    <p class="stage-slide__sub">双原创品牌角色 · 四方连续纹样系统与实体文创衍生</p>
+                  </div>
+                  <span class="stage-slide__cta">探索全案 ↗</span>
+                </div>
+              </a>
+
+              <a
+                class="stage-slide"
+                href="./cases/commercial-motion/index.html"
+                aria-hidden="true"
+                tabindex="-1"
+              >
+                <img
+                  src="./cases/commercial-motion/assets/ad-oolong-poster.webp"
+                  alt="03B 品牌动态影像合集 乌龙香水与声学美妆概念短片"
+                />
+                <div class="stage-slide__caption">
+                  <div>
+                    <h2 class="stage-slide__title">03B · 品牌动态影像合集（5 支）</h2>
+                    <p class="stage-slide__sub">3 横 + 2 竖双画幅放映厅 · 香氛、声学、美妆、国潮与茶饮</p>
+                  </div>
+                  <span class="stage-slide__cta">进入放映厅 ↗</span>
+                </div>
+              </a>
+            </div>
+
+            <div class="stage-tabs" role="tablist" aria-label="切换首屏精选作品">
+              <button
+                class="stage-tab is-active"
+                type="button"
+                role="tab"
+                aria-selected="true"
+                data-tag="BRAND IDENTITY"
+              >
+                <span class="stage-tab__code">01</span>
+                <span class="stage-tab__name">未时 WEISHI</span>
+                <span class="stage-tab__progress" aria-hidden="true"></span>
+              </button>
+              <button
+                class="stage-tab"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                data-tag="CAMPAIGN"
+              >
+                <span class="stage-tab__code">02A</span>
+                <span class="stage-tab__name">网易云暖冬</span>
+                <span class="stage-tab__progress" aria-hidden="true"></span>
+              </button>
+              <button
+                class="stage-tab"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                data-tag="CAMPAIGN POP"
+              >
+                <span class="stage-tab__code">02B</span>
+                <span class="stage-tab__name">FANTA 实验室</span>
+                <span class="stage-tab__progress" aria-hidden="true"></span>
+              </button>
+              <button
+                class="stage-tab"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                data-tag="BRAND IP"
+              >
+                <span class="stage-tab__code">03A</span>
+                <span class="stage-tab__name">紫笠 &amp; 星芽</span>
+                <span class="stage-tab__progress" aria-hidden="true"></span>
+              </button>
+              <button
+                class="stage-tab"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                data-tag="MOTION REEL"
+              >
+                <span class="stage-tab__code">03B</span>
+                <span class="stage-tab__name">动态影像 5 支</span>
+                <span class="stage-tab__progress" aria-hidden="true"></span>
+              </button>
+            </div>
           </div>
         </div>
       </section>
 
-      <section class="capability-strip" aria-label="核心能力">
-        <div class="capability-strip__grid page-shell">
-          <article class="capability reveal"><span>01 / PRODUCT</span><h3 data-edit-id="home-cap-product-title">产品体验设计</h3><p data-edit-id="home-cap-product-copy">从信息架构、用户流程到高保真 UI 与增长触点，把需求转译为连续体验。</p></article>
-          <article class="capability reveal"><span>02 / CAMPAIGN</span><h3 data-edit-id="home-cap-campaign-title">活动视觉系统</h3><p data-edit-id="home-cap-campaign-copy">以主 KV 为母题，建立跨屏幕、传播、包装与线下场景的统一视觉语言。</p></article>
-          <article class="capability reveal"><span>03 / IP</span><h3 data-edit-id="home-cap-ip-title">角色与世界观</h3><p data-edit-id="home-cap-ip-copy">从核心概念、角色基因到动作情绪、场景与衍生，塑造可持续延展的形象。</p></article>
-          <article class="capability reveal"><span>04 / AIGC</span><h3 data-edit-id="home-cap-aigc-title">生成式视觉叙事</h3><p data-edit-id="home-cap-aigc-copy">探索 AI 在短片、角色、风格与动态影像中的表达边界，服务于具体叙事。</p></article>
-        </div>
-      </section>
+      <!-- 3. Selected Works Asymmetric Gallery -->
+      <section class="section-block home-shell" id="works" aria-labelledby="worksTitle">
+        <div class="section-head">
+          <div class="reveal">
+            <p class="section-head__eyebrow">01 — 03 / SELECTED ARCHIVE</p>
+            <h2 class="section-head__title" id="worksTitle">精选视觉全案</h2>
+            <p class="section-head__desc">
+              围绕品牌建立、整合传播与动态影像三大视觉方向，完整呈现从策略概念到全媒介物料的系统化视觉提案。
+            </p>
+          </div>
 
-      <section id="work" aria-labelledby="work-title">
-        <div class="work-heading page-shell reveal">
-          <div class="work-heading__lead">
-            <div class="work-heading__index home-section-index">
-              <strong>02</strong>
-              <span>Work / Archive</span>
-            </div>
-            <div class="work-heading__title">
-              <h2 class="home-section-title" id="work-title">作品<br /><em>全景</em></h2>
-            </div>
+          <div class="filter-bar reveal" role="group" aria-label="按板块筛选作品">
+            <button class="filter-pill is-active" type="button" data-filter="all" aria-pressed="true">
+              全部 <span>(5)</span>
+            </button>
+            <button class="filter-pill" type="button" data-filter="brand" aria-pressed="false">
+              品牌全案 <span>(1)</span>
+            </button>
+            <button class="filter-pill" type="button" data-filter="campaign" aria-pressed="false">
+              活动视觉 <span>(2)</span>
+            </button>
+            <button class="filter-pill" type="button" data-filter="ip-motion" aria-pressed="false">
+              IP 与动态 <span>(2)</span>
+            </button>
           </div>
-          <div class="work-heading__intro">
-            <strong>05 CASE STUDIES · 04 DIRECTIONS</strong>
-            <p data-edit-id="home-work-intro">完整呈现产品、活动、IP 与 AIGC 四条创作主线。每个入口都对应真实素材、设计系统与可继续进入的案例页面。</p>
-          </div>
-        </div>
-
-        <article class="project-feature">
-          <div class="project-feature__media project-feature__phones" aria-label="Horizon 主要产品界面">
-            <img src="Horizon/UI部分/探索页.png" alt="Horizon 探索页" loading="lazy" />
-            <img src="Horizon/UI部分/首页.png" alt="Horizon 首页" loading="lazy" />
-            <img src="Horizon/UI部分/结伴详情页.png" alt="Horizon 结伴详情页" loading="lazy" />
-          </div>
-          <div class="project-feature__content">
-            <div class="project-number"><span>01 / Product design</span><span data-bind="projects.horizon.proof">8 个产品界面 · 5 个活动运营界面</span></div>
-            <h3 data-edit-id="home-horizon-title" data-bind="projects.horizon.name">Horizon</h3>
-            <div class="project-feature__description">
-              <p data-edit-id="home-horizon-summary" data-bind="projects.horizon.summary">围绕旅行发现、结伴决策与同行协作建立完整的移动端体验，并延展活动增长模块。</p>
-              <div class="project-tags"><span>产品体验</span><span>信息架构</span><span>UI 系统</span><span>Growth Design</span></div>
-              <a class="text-link" data-bind-href="projects.horizon.href" href="Horizon/case-study/Horizon-Case-Study-Preview.html">进入案例 <span aria-hidden="true">↗</span></a>
-            </div>
-          </div>
-        </article>
-
-        <div class="campaign-heading page-shell reveal">
-          <div><span>02 / CAMPAIGN VISUAL</span><h3>活动<br /><em>视觉设计</em></h3></div>
-          <p>从主视觉母题出发，延展到数字体验、传播物料与线下触点，保持完整画面与统一识别。</p>
         </div>
 
-        <div class="campaign-grid" aria-label="活动视觉案例">
-          <article class="project-card">
-            <a href="活动视觉设计/FANTA/case-study/public/index.html" aria-label="进入 FANTA Summer Happiness Lab 案例">
-              <div class="project-card__media"><img src="活动视觉设计/FANTA/主KV.png" alt="FANTA Summer Happiness Lab 主视觉" loading="lazy" /></div>
-            </a>
-            <div class="project-card__meta">
-              <div class="project-card__top"><span>02A / Campaign Visual</span><span data-bind="projects.fanta.proof">15 个视觉触点</span></div>
-              <h3 data-edit-id="home-fanta-title" data-bind="projects.fanta.name">FANTA Summer Happiness Lab</h3>
-              <p data-edit-id="home-fanta-summary" data-bind="projects.fanta.summary">从夏日气泡概念出发，建立覆盖主视觉、H5、包装、传播与周边的活动视觉系统。</p>
-              <a class="text-link" data-bind-href="projects.fanta.href" href="活动视觉设计/FANTA/case-study/public/index.html">进入案例 <span aria-hidden="true">↗</span></a>
+        <div class="works-grid">
+          <!-- Flagship Featured Case: 01 未时 WEISHI -->
+          <article
+            class="work-card work-card--featured reveal"
+            data-category="brand"
+            style="--case-accent: #c9a26a;"
+          >
+            <div class="work-card__showcase">
+              <div class="work-card__media">
+                <img
+                  class="work-card__img"
+                  src="./cases/weishi-brand/assets/01-hero-family.webp?v=11"
+                  alt="未时 WEISHI 植物浓香精与器物全家福主视觉"
+                />
+                <img
+                  class="work-card__img work-card__img--alt"
+                  src="./cases/weishi-brand/assets/10-space-facade.webp?v=11"
+                  alt="未时 WEISHI 门店门头与铜牌空间导视"
+                />
+              </div>
+
+              <div class="work-card__insets">
+                <div class="work-card__inset">
+                  <img
+                    src="./cases/weishi-brand/assets/13-product-family-lineup.webp?v=11"
+                    alt="未时寻香集全品类包装矩阵"
+                  />
+                  <span class="work-card__inset-label">PRODUCT LINEUP</span>
+                </div>
+                <div class="work-card__inset">
+                  <img
+                    src="./cases/weishi-brand/assets/03-logo-emboss-macro.webp"
+                    alt="350g 宣棉特种纸无色深压凹标志工艺微距"
+                  />
+                  <span class="work-card__inset-label">EMBOSS CRAFT</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="work-card__panel">
+              <div>
+                <div class="work-card__numeral" aria-hidden="true">01</div>
+                <div class="work-card__pillar">
+                  <span class="work-card__dot" aria-hidden="true"></span>
+                  <span>BRAND IDENTITY · PACKAGING · SPATIAL SI</span>
+                </div>
+                <h3 class="work-card__title">
+                  <a class="work-card__stretched-link" href="./cases/weishi-brand/index.html">
+                    《未时 WEISHI》现代东方植物香氛与生活器物品牌全案
+                  </a>
+                </h3>
+                <p class="work-card__sub-en">Edition of Stillness — 13:00 to 15:00</p>
+                <p class="work-card__desc">
+                  以十二时辰「未时」西斜 15° 午后日影为母源，提炼 2:3「日影窗棂印」品牌识别；统筹 350g 未漂白宣棉纸、孔洞石器物视觉、户外灯箱媒介与门店空间导视 SI。
+                </p>
+
+                <ul class="work-card__specs" aria-label="交付物明细">
+                  <li>日影窗棂印 VI</li>
+                  <li>特种纸与洞石包装</li>
+                  <li>门店空间 SI</li>
+                  <li>实物摄影视觉</li>
+                </ul>
+              </div>
+
+              <div class="work-card__foot">
+                <span class="work-card__year">CASE 01 · FULL MONOGRAPH</span>
+                <span class="work-card__action">
+                  进入完整全案 <span class="work-card__arrow" aria-hidden="true">→</span>
+                </span>
+              </div>
             </div>
           </article>
-          <article class="project-card">
-            <a href="活动视觉设计/网易云暖冬/case-study/index.html" aria-label="进入网易云音乐暖冬活动案例">
-              <div class="project-card__media"><img src="活动视觉设计/网易云暖冬/活动KV.png" alt="网易云音乐黑胶转冬暖声环绕活动主视觉" loading="lazy" /></div>
-            </a>
-            <div class="project-card__meta">
-              <div class="project-card__top"><span>02B / Campaign Visual</span><span data-bind="projects.winter.proof">11 个视觉触点</span></div>
-              <h3 data-edit-id="home-winter-title" data-bind="projects.winter.name">黑胶转冬，暖声环绕</h3>
-              <p data-edit-id="home-winter-summary" data-bind="projects.winter.summary">将黑胶唱片的循环轨迹转化为暖冬视觉母题，贯穿播放、生成、分享与线下触点。</p>
-              <a class="text-link" data-bind-href="projects.winter.href" href="活动视觉设计/网易云暖冬/case-study/index.html">进入案例 <span aria-hidden="true">↗</span></a>
+
+          <!-- Case 02A: NetEase Winter Vinyl -->
+          <article
+            class="work-card reveal"
+            data-category="campaign"
+            style="--case-accent: #e63b2e;"
+          >
+            <div class="work-card__media">
+              <img
+                class="work-card__img"
+                src="./cases/netease-winter/assets/kv-main.webp"
+                alt="网易云音乐 黑胶转冬 暖声环绕 主视觉 KV"
+              />
+              <img
+                class="work-card__img work-card__img--alt"
+                src="./cases/netease-winter/assets/offline-subway.webp"
+                alt="网易云音乐暖冬地铁通道巨幅灯箱延展"
+              />
+            </div>
+
+            <div class="work-card__body">
+              <div>
+                <div class="work-card__kicker">
+                  <span class="work-card__dot" aria-hidden="true"></span>
+                  <span>02A · CAMPAIGN VISUAL</span>
+                </div>
+                <h3 class="work-card__title">
+                  <a class="work-card__stretched-link" href="./cases/netease-winter/index.html">
+                    网易云音乐《黑胶转冬，暖声环绕》
+                  </a>
+                </h3>
+                <p class="work-card__desc">
+                  将黑胶唱片与云村红转译为雪夜发光旋转的「暖红声轨」，并由黑白双麋鹿串联主视觉 KV、端内全链路 UI、6 楼层 H5 与限定黑胶实体周边。
+                </p>
+                <ul class="work-card__specs" aria-label="交付物明细">
+                  <li>Campaign KV</li>
+                  <li>App 端内体验</li>
+                  <li>6 楼层活动 H5</li>
+                  <li>限定黑胶周边</li>
+                </ul>
+              </div>
+
+              <div class="work-card__foot">
+                <span class="work-card__year">NETEASE CLOUD MUSIC · 2026</span>
+                <span class="work-card__action">
+                  探索全案 <span class="work-card__arrow" aria-hidden="true">↗</span>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Case 02B: FANTA Summer Happiness Lab -->
+          <article
+            class="work-card reveal"
+            data-category="campaign"
+            style="--case-accent: #ff6a00;"
+          >
+            <div class="work-card__media">
+              <img
+                class="work-card__img"
+                src="./cases/fanta-summer/assets/kv-main.webp"
+                alt="FANTA 芬达 夏日快乐实验室 活动主视觉 KV"
+              />
+              <img
+                class="work-card__img work-card__img--alt"
+                src="./cases/fanta-summer/assets/merch-can.webp"
+                alt="FANTA 夏日实验室限定摩登罐实体周边"
+              />
+            </div>
+
+            <div class="work-card__body">
+              <div>
+                <div class="work-card__kicker">
+                  <span class="work-card__dot" aria-hidden="true"></span>
+                  <span>02B · CAMPAIGN POP &amp; MERCH</span>
+                </div>
+                <h3 class="work-card__title">
+                  <a class="work-card__stretched-link" href="./cases/fanta-summer/index.html">
+                    FANTA《夏日快乐实验室》整合活动视觉
+                  </a>
+                </h3>
+                <p class="work-card__desc">
+                  以电光钴蓝 × 芬达活力橙高能撞色与悬浮气泡视窗为视觉引擎，落地多比例海报延展、小红书 3:4 图文、15 秒声画短片及 4 款实用周边。
+                </p>
+                <ul class="work-card__specs" aria-label="交付物明细">
+                  <li>多尺寸延展</li>
+                  <li>小红书 3:4</li>
+                  <li>15s 声画短片</li>
+                  <li>4 款实物周边</li>
+                </ul>
+              </div>
+
+              <div class="work-card__foot">
+                <span class="work-card__year">FANTA SUMMER LAB · 2026</span>
+                <span class="work-card__action">
+                  探索全案 <span class="work-card__arrow" aria-hidden="true">↗</span>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Case 03A: Brand IP (Purple Li & Xingya) Diptych -->
+          <article
+            class="work-card reveal"
+            data-category="ip-motion"
+            style="--case-accent: #b58a4a;"
+          >
+            <div class="work-card__media">
+              <div class="work-card__diptych">
+                <div class="work-card__diptych-pane">
+                  <img
+                    src="./cases/brand-ip/assets/pl-hero-dark.webp"
+                    alt="Purple Li 紫笠 东方侠客猫角色主视觉"
+                    style="object-position: center 22%;"
+                  />
+                  <span class="work-card__diptych-cap">I. 紫笠 PURPLE LI</span>
+                </div>
+                <div class="work-card__diptych-pane">
+                  <img
+                    src="./cases/brand-ip/assets/xy-hero-wide.webp"
+                    alt="XINGYA 星芽 治愈系云端品牌角色"
+                    style="object-position: center;"
+                  />
+                  <span class="work-card__diptych-cap">II. 星芽 XINGYA</span>
+                </div>
+              </div>
+              <img
+                class="work-card__img work-card__img--alt"
+                src="./cases/brand-ip/assets/pl-photo-family.webp"
+                alt="紫笠全套实体文创与周边延展陈列"
+              />
+            </div>
+
+            <div class="work-card__body">
+              <div>
+                <div class="work-card__kicker">
+                  <span class="work-card__dot" aria-hidden="true"></span>
+                  <span>03A · ORIGINAL BRAND IP</span>
+                </div>
+                <h3 class="work-card__title">
+                  <a class="work-card__stretched-link" href="./cases/brand-ip/index.html">
+                    品牌 IP 全案《紫笠 Purple Li &amp; 星芽 XINGYA》
+                  </a>
+                </h3>
+                <p class="work-card__desc">
+                  双风格原创品牌 IP 角色全案：覆盖三视图比例规范、情绪表情与换装系统、四方连续辅助纹样推导、IP 宣传短片及实体衍生实物摄影。
+                </p>
+                <ul class="work-card__specs" aria-label="交付物明细">
+                  <li>角色三视图</li>
+                  <li>四方连续纹样</li>
+                  <li>IP 动态短片</li>
+                  <li>实体文创衍生</li>
+                </ul>
+              </div>
+
+              <div class="work-card__foot">
+                <span class="work-card__year">DUAL IP SYSTEM · 2026</span>
+                <span class="work-card__action">
+                  探索全案 <span class="work-card__arrow" aria-hidden="true">↗</span>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Case 03B: Brand Motion Reel -->
+          <article
+            class="work-card reveal"
+            data-category="ip-motion"
+            style="--case-accent: #d4af6a;"
+          >
+            <div class="work-card__media">
+              <img
+                class="work-card__img"
+                src="./cases/commercial-motion/assets/ad-oolong-poster.webp"
+                alt="欧珑乌龙香水品牌动态短片画面"
+              />
+              <img
+                class="work-card__img work-card__img--alt"
+                src="./cases/commercial-motion/assets/ad-headphone-poster.webp"
+                alt="无线降噪耳机声学视觉动态短片画面"
+              />
+              <span class="work-card__timecode">01:26.8 · 5 FILMS</span>
+            </div>
+
+            <div class="work-card__body">
+              <div>
+                <div class="work-card__kicker">
+                  <span class="work-card__dot" aria-hidden="true"></span>
+                  <span>03B · BRAND MOTION REEL</span>
+                </div>
+                <h3 class="work-card__title">
+                  <a class="work-card__stretched-link" href="./cases/commercial-motion/index.html">
+                    品牌动态影像合集（5 支有声短片）
+                  </a>
+                </h3>
+                <p class="work-card__desc">
+                  横跨香氛、声学硬件、高定美妆、国潮文创与鲜果茶饮 5 大消费品类，包含 3 支宽银幕品牌短片与 2 支 9:16 竖屏社媒短片的暗房双画幅放映厅。
+                </p>
+                <ul class="work-card__specs" aria-label="交付物明细">
+                  <li>3 支宽银幕短片</li>
+                  <li>2 支 9:16 竖屏</li>
+                  <li>原生音画直出</li>
+                  <li>全屏暗房剧场</li>
+                </ul>
+              </div>
+
+              <div class="work-card__foot">
+                <span class="work-card__year">5 SOUNDED FILMS · 86.8S</span>
+                <span class="work-card__action">
+                  进入放映厅 <span class="work-card__arrow" aria-hidden="true">↗</span>
+                </span>
+              </div>
             </div>
           </article>
         </div>
-
-        <article class="duo-feature">
-          <div class="duo-feature__copy">
-            <div class="project-number"><span>03 / Original IP</span><span data-bind="projects.ip.proof">2 个原创 IP · 26 张系统设计</span></div>
-            <h3>原创 IP<br /><em>角色世界</em></h3>
-            <div>
-              <p data-edit-id="home-ip-summary" data-bind="projects.ip.summary">用两种截然不同的情绪气质，完成 XINGYA 星芽与 Purple Li 紫笠的角色系统。</p>
-              <div class="project-tags"><span>角色设定</span><span>世界观</span><span>动作情绪</span><span>商业延展</span></div>
-              <a class="text-link" href="ip-design.html">进入 IP 专题 <span aria-hidden="true">→</span></a>
-            </div>
-          </div>
-          <a class="duo-feature__media duo-feature__media--characters" href="ip-design.html" aria-label="进入原创 IP 设计专题">
-            <img src="IP设计/web-assets/xingya-portrait-clean.png" alt="XINGYA 星芽原创 IP 角色肖像" loading="lazy" />
-            <img src="IP设计/web-assets/purple-li-portrait-clean.png" alt="Purple Li 紫笠原创 IP 角色肖像" loading="lazy" />
-          </a>
-        </article>
-
-        <article class="duo-feature duo-feature--reverse">
-          <div class="duo-feature__copy">
-            <div class="project-number"><span>04 / AIGC Visual Lab</span><span data-bind="projects.aigc.proof">4 支短片 · 70 张角色 · 20 张场景</span></div>
-            <h3>生成式<br /><em>视觉实验</em></h3>
-            <div>
-              <p data-edit-id="home-aigc-summary" data-bind="projects.aigc.summary">从叙事短片、角色风格到场景氛围，持续测试生成式视觉在镜头、情绪、形象与世界塑造中的可能性。</p>
-              <div class="project-tags"><span>AI 短片</span><span>角色探索</span><span>水墨风格</span><span>场景探索</span></div>
-              <a class="text-link" href="aigc-visual.html">进入 AIGC 专题 <span aria-hidden="true">→</span></a>
-            </div>
-          </div>
-          <a class="duo-feature__media duo-feature__media--aigc" href="aigc-visual.html" aria-label="进入 AIGC 视觉创作专题">
-            <img src="AIGC视觉创作/角色设计/3D CG/456ec228c57affbd0780889825c1d590.png" alt="红发幻想角色的 AIGC 视觉探索" loading="lazy" />
-          </a>
-        </article>
       </section>
 
-      <section class="closing-cta" id="contact" aria-labelledby="contact-title">
-        <div class="closing-cta__inner reveal">
-          <p class="eyebrow">Contact / Next chapter</p>
-          <h2 id="contact-title" data-edit-id="home-contact-title">一起把下一次<br />想象变成现实。</h2>
-          <p data-edit-id="home-contact-copy">正在寻找 AIGC 视觉设计、AI 创意与综合视觉方向的机会。</p>
+      <!-- 4. Darkroom Brand Motion Strip -->
+      <section class="motion-band" id="motion" aria-labelledby="motionTitle">
+        <div class="home-shell">
+          <div class="section-head">
+            <div class="reveal">
+              <p class="section-head__eyebrow">03B · BRAND MOTION REEL</p>
+              <h2 class="section-head__title" id="motionTitle">五支有声动态影像短片直达</h2>
+              <p class="section-head__desc">
+                点击任意单支成片卡片，直接进入暗房放映厅对应播放单元，支持原生有声播放与分镜拆解查看。
+              </p>
+            </div>
+            <a class="motion-band__cta reveal" href="./cases/commercial-motion/index.html">
+              进入暗房放映厅 ↗
+            </a>
+          </div>
+
+          <div class="reel-strip reveal">
+            <a class="reel-card" href="./cases/commercial-motion/index.html#film-oolong">
+              <div class="reel-card__media">
+                <img
+                  src="./cases/commercial-motion/assets/ad-oolong-poster.webp"
+                  alt="01 乌龙香水 写意无极 品牌短片"
+                />
+                <span class="reel-card__ratio">1.82:1</span>
+                <span class="reel-card__play" aria-hidden="true">▶</span>
+              </div>
+              <div class="reel-card__body">
+                <span class="reel-card__meta">01 · 14.9s · 香氛</span>
+                <strong class="reel-card__title">乌龙香水 · 写意无极</strong>
+              </div>
+            </a>
+
+            <a class="reel-card" href="./cases/commercial-motion/index.html#film-headphone">
+              <div class="reel-card__media">
+                <img
+                  src="./cases/commercial-motion/assets/ad-headphone-poster.webp"
+                  alt="02 无线降噪耳机 声盾 品牌短片"
+                />
+                <span class="reel-card__ratio">16:9</span>
+                <span class="reel-card__play" aria-hidden="true">▶</span>
+              </div>
+              <div class="reel-card__body">
+                <span class="reel-card__meta">02 · 23.9s · 声学硬件</span>
+                <strong class="reel-card__title">无线降噪耳机 · 声盾</strong>
+              </div>
+            </a>
+
+            <a class="reel-card" href="./cases/commercial-motion/index.html#film-lipstick">
+              <div class="reel-card__media">
+                <img
+                  src="./cases/commercial-motion/assets/ad-lipstick-poster.webp"
+                  alt="03 黑金方管 破框持色 品牌短片"
+                />
+                <span class="reel-card__ratio">1.82:1</span>
+                <span class="reel-card__play" aria-hidden="true">▶</span>
+              </div>
+              <div class="reel-card__body">
+                <span class="reel-card__meta">03 · 15.0s · 美妆</span>
+                <strong class="reel-card__title">黑金方管 · 破框持色</strong>
+              </div>
+            </a>
+
+            <a class="reel-card" href="./cases/commercial-motion/index.html#film-gugong">
+              <div class="reel-card__media">
+                <img
+                  src="./cases/commercial-motion/assets/ad-gugong-poster.webp"
+                  alt="04 故宫淘宝 双喜毛毯 竖屏短片"
+                  style="object-position: center 52%;"
+                />
+                <span class="reel-card__ratio">9:16</span>
+                <span class="reel-card__play" aria-hidden="true">▶</span>
+              </div>
+              <div class="reel-card__body">
+                <span class="reel-card__meta">04 · 18.0s · 国潮文创</span>
+                <strong class="reel-card__title">故宫淘宝 · 双喜毛毯</strong>
+              </div>
+            </a>
+
+            <a class="reel-card" href="./cases/commercial-motion/index.html#film-nayuki">
+              <div class="reel-card__media">
+                <img
+                  src="./cases/commercial-motion/assets/ad-nayuki-poster.webp"
+                  alt="05 奈雪 4.12 抹茶粉云 竖屏短片"
+                  style="object-position: center 44%;"
+                />
+                <span class="reel-card__ratio">9:16</span>
+                <span class="reel-card__play" aria-hidden="true">▶</span>
+              </div>
+              <div class="reel-card__body">
+                <span class="reel-card__meta">05 · 15.0s · 新茶饮</span>
+                <strong class="reel-card__title">奈雪 4.12 · 抹茶粉云</strong>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Standalone UI / UX Product Design Section (#ui-design) -->
+      <section class="ui-band" id="ui-design" aria-labelledby="uiTitle">
+        <div class="home-shell">
+          <div class="section-head">
+            <div class="reveal">
+              <p class="section-head__eyebrow">04 · UI / UX PRODUCT DESIGN</p>
+              <h2 class="section-head__title" id="uiTitle">UI 设计 · Horizon 旅行社交 App</h2>
+              <p class="section-head__desc">
+                独立移动端产品体验与增长视觉提案：围绕「发现灵感 → 结伴决策 → 群聊协同 → 活动激励」核心闭环，完成 7 张核心产品界面、5 张活动运营界面与 1 套设计规范。
+              </p>
+            </div>
+            <a class="motion-band__cta reveal" href="./cases/horizon-ui/index.html">
+              进入完整 UI 案例 ↗
+            </a>
+          </div>
+
+          <article class="horizon-feature reveal" style="--case-accent: #ef5b45;">
+            <div class="horizon-feature__info">
+              <div>
+                <div class="work-card__kicker">
+                  <span class="work-card__dot" aria-hidden="true"></span>
+                  <span>TRAVEL SOCIAL APP · UI SYSTEM · GROWTH DESIGN</span>
+                </div>
+                <h3 class="horizon-feature__title">Horizon｜让旅行灵感，走到同行出发</h3>
+                <p class="work-card__sub-en">From Travel Inspiration to Shared Journeys</p>
+                <p class="work-card__desc">
+                  针对旅行社交中“内容多、落地难”的断层，以奶油暖白降低高密度卡片阅读负担，用珊瑚橙聚焦申请、组队与任务等关键意图，把目的地内容、同行者信任信息与行前群聊整合为统一体验。
+                </p>
+
+                <ol class="horizon-flow" aria-label="Horizon 核心体验链路">
+                  <li>
+                    <span class="horizon-flow__num">01</span>
+                    <strong>发现灵感</strong>
+                    <span>首页 · 探索页</span>
+                  </li>
+                  <li>
+                    <span class="horizon-flow__num">02</span>
+                    <strong>结伴决策</strong>
+                    <span>结伴列表 · 详情</span>
+                  </li>
+                  <li>
+                    <span class="horizon-flow__num">03</span>
+                    <strong>群聊协同</strong>
+                    <span>消息 · 行前工作台</span>
+                  </li>
+                  <li>
+                    <span class="horizon-flow__num">04</span>
+                    <strong>活动激励</strong>
+                    <span>活动中心 · 3 大玩法</span>
+                  </li>
+                </ol>
+
+                <div class="horizon-swatches" aria-label="Horizon 核心色彩规范（点击复制）">
+                  <button class="horizon-swatch" type="button" data-copy="#FF6A4D">
+                    <span class="horizon-swatch__chip" style="background: #FF6A4D;"></span>
+                    <span class="horizon-swatch__label"><code>#FF6A4D</code> Primary</span>
+                  </button>
+                  <button class="horizon-swatch" type="button" data-copy="#FFA366">
+                    <span class="horizon-swatch__chip" style="background: #FFA366;"></span>
+                    <span class="horizon-swatch__label"><code>#FFA366</code> Secondary</span>
+                  </button>
+                  <button class="horizon-swatch" type="button" data-copy="#FFF7F0">
+                    <span class="horizon-swatch__chip" style="background: #FFF7F0;"></span>
+                    <span class="horizon-swatch__label"><code>#FFF7F0</code> Warm BG</span>
+                  </button>
+                  <button class="horizon-swatch" type="button" data-copy="#1A1A1A">
+                    <span class="horizon-swatch__chip" style="background: #1A1A1A; border-color: rgba(244,242,236,0.28);"></span>
+                    <span class="horizon-swatch__label"><code>#1A1A1A</code> Ink</span>
+                  </button>
+                </div>
+
+                <ul class="work-card__specs" aria-label="UI 项目交付物">
+                  <li>13 张高保真界面</li>
+                  <li>7 核心产品页</li>
+                  <li>5 活动运营页</li>
+                  <li>1 套 UI 规范</li>
+                </ul>
+              </div>
+
+              <div class="horizon-feature__actions">
+                <a class="btn-alabaster" href="./cases/horizon-ui/index.html">浏览完整交互案例 ↗</a>
+                <a class="btn-hairline" href="./cases/horizon-ui/index.html#system">查看设计规范 ↗</a>
+              </div>
+            </div>
+
+            <div class="horizon-feature__stage">
+              <div class="horizon-feature__glow" aria-hidden="true"></div>
+              <span class="horizon-feature__tag">13 SCREENS · iOS UI SYSTEM</span>
+              <div class="horizon-phone-trio">
+                <figure class="horizon-phone horizon-phone--side">
+                  <img
+                    src="./cases/horizon-ui/assets/explore.webp"
+                    alt="Horizon 探索页：旅行笔记瀑布流与兴趣旅伴推荐"
+                    loading="lazy"
+                    data-zoom="Horizon 探索页 · 内容瀑布流与兴趣匹配"
+                  />
+                </figure>
+                <figure class="horizon-phone horizon-phone--center">
+                  <img
+                    src="./cases/horizon-ui/assets/home.webp"
+                    alt="Horizon 首页：杭州西湖结伴计划与热门目的地"
+                    loading="lazy"
+                    data-zoom="Horizon 首页 · 结伴焦点位与热门目的地"
+                  />
+                </figure>
+                <figure class="horizon-phone horizon-phone--side">
+                  <img
+                    src="./cases/horizon-ui/assets/companion-detail.webp"
+                    alt="Horizon 结伴详情页：行程安排、预算与同行成员信息"
+                    loading="lazy"
+                    data-zoom="Horizon 结伴详情 · 行程、预算与信任信息"
+                  />
+                </figure>
+              </div>
+            </div>
+          </article>
+
+          <div class="explore-group reveal">
+            <div class="explore-group__head">
+              <span class="explore-group__label">CORE SCREENS &amp; DESIGN SYSTEM</span>
+              <span class="explore-group__count">结伴协同 · 活动运营 · 视觉规范（点击界面高清放大或进入全案）</span>
+            </div>
+
+            <div class="horizon-subgrid">
+              <div class="horizon-screen-strip">
+                <figure class="horizon-screen-card">
+                  <div class="horizon-screen-card__media">
+                    <img
+                      src="./cases/horizon-ui/assets/companion-list.webp"
+                      alt="Horizon 结伴计划列表页"
+                      loading="lazy"
+                      data-zoom="01 · Horizon 结伴计划列表页"
+                    />
+                  </div>
+                  <figcaption class="horizon-screen-card__body">
+                    <span>01 · COMPANION</span>
+                    <strong>结伴计划列表</strong>
+                  </figcaption>
+                </figure>
+
+                <figure class="horizon-screen-card">
+                  <div class="horizon-screen-card__media">
+                    <img
+                      src="./cases/horizon-ui/assets/chat-detail.webp"
+                      alt="Horizon 群聊协同工作台"
+                      loading="lazy"
+                      data-zoom="02 · Horizon 群聊协同工作台（路线文件与集合点）"
+                    />
+                  </div>
+                  <figcaption class="horizon-screen-card__body">
+                    <span>02 · WORKBENCH</span>
+                    <strong>群聊协同工作台</strong>
+                  </figcaption>
+                </figure>
+
+                <figure class="horizon-screen-card">
+                  <div class="horizon-screen-card__media">
+                    <img
+                      src="./cases/horizon-ui/assets/campaign-center.webp"
+                      alt="Horizon 活动运营中心列表页"
+                      loading="lazy"
+                      data-zoom="03 · Horizon 活动运营中心列表页"
+                    />
+                  </div>
+                  <figcaption class="horizon-screen-card__body">
+                    <span>03 · CAMPAIGN</span>
+                    <strong>活动运营中心</strong>
+                  </figcaption>
+                </figure>
+
+                <figure class="horizon-screen-card">
+                  <div class="horizon-screen-card__media">
+                    <img
+                      src="./cases/horizon-ui/assets/campaign-teamup.webp"
+                      alt="Horizon 旅行搭子召集令活动页"
+                      loading="lazy"
+                      data-zoom="04 · Horizon 旅行搭子召集令活动页"
+                    />
+                  </div>
+                  <figcaption class="horizon-screen-card__body">
+                    <span>04 · GROWTH</span>
+                    <strong>旅行搭子召集令</strong>
+                  </figcaption>
+                </figure>
+              </div>
+
+              <figure class="horizon-system-card">
+                <div class="horizon-system-card__media">
+                  <img
+                    src="./cases/horizon-ui/assets/design-system.webp"
+                    alt="Horizon UI 设计规范总览板"
+                    loading="lazy"
+                    data-zoom="Horizon UI 设计规范 · 关键词、字体、色彩、图标、组件与核心界面"
+                  />
+                </div>
+                <figcaption class="explore-board-card__bar">
+                  <div>
+                    <span class="explore-board-card__meta">DESIGN SYSTEM · 完整规范板</span>
+                    <strong class="explore-board-card__title">色彩 · 字体 · 图标 · 组件规范</strong>
+                  </div>
+                  <a class="explore-board-card__link" href="./cases/horizon-ui/index.html#system">规范详情 ↗</a>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Standalone Other Explorations Section (#explorations) -->
+      <section class="explore-band" id="explorations" aria-labelledby="exploreTitle">
+        <div class="home-shell">
+          <div class="section-head">
+            <div class="reveal">
+              <p class="section-head__eyebrow">05 · OTHER EXPLORATIONS</p>
+              <h2 class="section-head__title" id="exploreTitle">其他探索 · 平面与创意短片</h2>
+              <p class="section-head__desc">
+                独立于全案体系之外的跨风格视觉探索：包含 3 组平面与 Banner 视觉合集（20 幅）及 4 支有声创意叙事短片。
+              </p>
+            </div>
+            <a class="motion-band__cta reveal" href="./cases/other-explorations/index.html">
+              进入完整探索展厅 ↗
+            </a>
+          </div>
+
+          <!-- Sub-block A: 3 Graphic & Banner Boards (20 works) -->
+          <div class="explore-group reveal">
+            <div class="explore-group__head">
+              <span class="explore-group__label">A · GRAPHIC &amp; BANNER BOARDS</span>
+              <span class="explore-group__count">3 组视觉合集板（共 20 幅 · 点击图片放大）</span>
+            </div>
+
+            <div class="explore-graphic-grid">
+              <figure class="explore-board-card">
+                <div class="explore-board-card__media">
+                  <img
+                    src="./cases/other-explorations/assets/graphic-board-01.webp"
+                    alt="平面合集 01：年终盛典、万般有趣潮玩、星芽桃桃星球冰联名、水花相契水墨与幸运扭蛋站"
+                    loading="lazy"
+                    data-zoom="平面合集 01 · 活动主视觉、IP 联名与东方意境（5 幅）"
+                  />
+                </div>
+                <figcaption class="explore-board-card__bar">
+                  <div>
+                    <span class="explore-board-card__meta">BOARD 01 · 5 幅作品</span>
+                    <strong class="explore-board-card__title">活动主视觉 · IP 联名 · 东方水墨</strong>
+                  </div>
+                  <a class="explore-board-card__link" href="./cases/other-explorations/index.html#exp-graphic">展厅查看 ↗</a>
+                </figcaption>
+              </figure>
+
+              <figure class="explore-board-card">
+                <div class="explore-board-card__media">
+                  <img
+                    src="./cases/other-explorations/assets/graphic-board-02.webp"
+                    alt="平面合集 02：九组跨风格 Banner 视觉矩阵"
+                    loading="lazy"
+                    data-zoom="平面合集 02 · 跨风格 Banner 视觉矩阵（9 幅）"
+                  />
+                </div>
+                <figcaption class="explore-board-card__bar">
+                  <div>
+                    <span class="explore-board-card__meta">BOARD 02 · 9 幅作品</span>
+                    <strong class="explore-board-card__title">餐饮 · 演出 · 3D 潮玩 · 扁平插画矩阵</strong>
+                  </div>
+                  <a class="explore-board-card__link" href="./cases/other-explorations/index.html#exp-graphic">展厅查看 ↗</a>
+                </figcaption>
+              </figure>
+
+              <figure class="explore-board-card">
+                <div class="explore-board-card__media">
+                  <img
+                    src="./cases/other-explorations/assets/graphic-board-03.webp"
+                    alt="平面合集 03：概念海报、河南辣汤美食、发光徒步与游戏视觉"
+                    loading="lazy"
+                    data-zoom="平面合集 03 · 概念海报、地方美食与游戏视觉（6 幅）"
+                  />
+                </div>
+                <figcaption class="explore-board-card__bar">
+                  <div>
+                    <span class="explore-board-card__meta">BOARD 03 · 6 幅作品</span>
+                    <strong class="explore-board-card__title">概念海报 · 地方美食 · 美漫游戏</strong>
+                  </div>
+                  <a class="explore-board-card__link" href="./cases/other-explorations/index.html#exp-graphic">展厅查看 ↗</a>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <!-- Sub-block B: 4 Creative Narrative Short Films -->
+          <div class="explore-group reveal">
+            <div class="explore-group__head">
+              <span class="explore-group__label">B · CREATIVE NARRATIVE SHORT FILMS</span>
+              <span class="explore-group__count">4 支有声叙事短片（总长 11:56 · 点击进入播放）</span>
+            </div>
+
+            <div class="explore-film-grid">
+              <a class="reel-card" href="./cases/other-explorations/index.html#exp-film-deterrence">
+                <div class="reel-card__media">
+                  <img
+                    src="./cases/other-explorations/assets/film-deterrence-poster.webp"
+                    alt="《威慑的力量》三体赛道科幻动画短片"
+                    loading="lazy"
+                  />
+                  <span class="reel-card__ratio">05:00</span>
+                  <span class="reel-card__play" aria-hidden="true">▶</span>
+                </div>
+                <div class="reel-card__body">
+                  <span class="reel-card__meta">01 · 3D 科幻动画 · 三体赛道</span>
+                  <strong class="reel-card__title">《威慑的力量》</strong>
+                </div>
+              </a>
+
+              <a class="reel-card" href="./cases/other-explorations/index.html#exp-film-wenming">
+                <div class="reel-card__media">
+                  <img
+                    src="./cases/other-explorations/assets/film-wenming-poster.webp"
+                    alt="《纹明计划》三体同人科幻短片"
+                    loading="lazy"
+                  />
+                  <span class="reel-card__ratio">03:39</span>
+                  <span class="reel-card__play" aria-hidden="true">▶</span>
+                </div>
+                <div class="reel-card__body">
+                  <span class="reel-card__meta">02 · 硬核科幻短片 · 三体赛道</span>
+                  <strong class="reel-card__title">《纹明计划》</strong>
+                </div>
+              </a>
+
+              <a class="reel-card" href="./cases/other-explorations/index.html#exp-film-last-sound">
+                <div class="reel-card__media">
+                  <img
+                    src="./cases/other-explorations/assets/film-last-sound-poster.webp"
+                    alt="《最后一段声音》温情写实短片"
+                    loading="lazy"
+                  />
+                  <span class="reel-card__ratio">01:04</span>
+                  <span class="reel-card__play" aria-hidden="true">▶</span>
+                </div>
+                <div class="reel-card__body">
+                  <span class="reel-card__meta">03 · 温情写实 · 记忆叙事</span>
+                  <strong class="reel-card__title">《最后一段声音》</strong>
+                </div>
+              </a>
+
+              <a class="reel-card" href="./cases/other-explorations/index.html#exp-film-fanta-story">
+                <div class="reel-card__media">
+                  <img
+                    src="./cases/other-explorations/assets/film-fanta-story-poster.webp"
+                    alt="《芬达 · 青春气泡微电影》剧情短片"
+                    loading="lazy"
+                  />
+                  <span class="reel-card__ratio">02:13</span>
+                  <span class="reel-card__play" aria-hidden="true">▶</span>
+                </div>
+                <div class="reel-card__body">
+                  <span class="reel-card__meta">04 · 青春剧情 · 品牌故事</span>
+                  <strong class="reel-card__title">《芬达 · 青春气泡微电影》</strong>
+                </div>
+              </a>
+            </div>
+          </div>
         </div>
       </section>
     </main>
 
+    <!-- 7. Colophon Footer -->
     <footer class="site-footer">
-      <span data-bind="profile.name">方鑫海</span>
-      <span>AIGC Visual Design · Product · Campaign · IP</span>
-      <a href="#top">Back to top ↑</a>
+      <div class="home-shell site-footer__inner">
+        <span>方鑫海 · 品牌视觉与创意设计师</span>
+        <span>BRAND IDENTITY · CAMPAIGN · IP &amp; MOTION · UI DESIGN · EXPLORATIONS · 2026</span>
+        <a class="site-footer__top" href="#top">回到顶部 ↑</a>
+      </div>
     </footer>
 
-    <dialog class="lightbox" aria-label="作品大图预览">
-      <button class="lightbox__close" type="button" aria-label="关闭预览">×</button>
-      <div class="lightbox__stage"><img src="" alt="" /></div>
-      <p class="lightbox__caption"></p>
-    </dialog>
-
-    <div class="edit-hotzone" aria-label="页面编辑工具">
-      <div class="edit-panel">
-        <button class="edit-toggle" type="button" aria-pressed="false">编辑</button>
-        <button class="edit-save" type="button">保存</button>
-        <button class="edit-export" id="exportHtml" type="button" onclick="portfolioExport()">导出 HTML</button>
-        <span class="edit-status" aria-live="polite"></span>
-      </div>
-    </div>
+    <script src="./shared/motion.js"></script>
+    <script src="./home.js"></script>
   </body>
 </html>
