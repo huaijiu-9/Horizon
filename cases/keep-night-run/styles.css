@@ -1734,3 +1734,214 @@ html, body {
   line-height: 1.66;
   color: var(--kr-muted);
 }
+
+/* Target Audience 3-Tier Matrix */
+.strategy-block {
+  margin-top: 24px;
+  padding: 22px 24px;
+  border-radius: 16px;
+  border: 1px solid var(--kr-rule);
+  background: linear-gradient(180deg, rgba(20, 14, 48, 0.56), rgba(11, 9, 28, 0.86));
+}
+
+.strategy-block__head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
+  padding-bottom: 14px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--kr-rule);
+}
+
+.strategy-block__head strong {
+  font-size: 15px;
+  color: var(--kr-white);
+}
+
+.strategy-block__head span {
+  font-family: var(--font-code);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  color: var(--kr-mint);
+}
+
+.persona-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.persona-card {
+  padding: 16px 18px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid var(--kr-rule);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.persona-card__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.persona-card__tag {
+  font-family: var(--font-code);
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  color: var(--kr-mint);
+}
+
+.persona-card__share {
+  font-family: var(--font-code);
+  font-size: 10.5px;
+  padding: 2px 8px;
+  border-radius: 99px;
+  background: rgba(36, 199, 137, 0.12);
+  color: var(--kr-mint);
+}
+
+.persona-card h4 {
+  margin: 0;
+  font-size: 15px;
+  color: var(--kr-white);
+}
+
+.persona-card dl {
+  margin: 0;
+  display: grid;
+  gap: 7px;
+}
+
+.persona-card dt {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--kr-dim);
+  letter-spacing: 0.04em;
+}
+
+.persona-card dd {
+  margin: 2px 0 0;
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--kr-muted);
+}
+
+/* Full-Funnel O2O Conversion Architecture */
+.funnel-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.funnel-step {
+  padding: 15px 16px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid var(--kr-rule);
+  position: relative;
+}
+
+.funnel-step__stage {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: var(--font-code);
+  font-size: 10.5px;
+  color: var(--kr-mint);
+  margin-bottom: 8px;
+}
+
+.funnel-step h4 {
+  margin: 0 0 6px;
+  font-size: 14px;
+  color: var(--kr-white);
+}
+
+.funnel-step p {
+  margin: 0 0 10px;
+  font-size: 12.2px;
+  line-height: 1.55;
+  color: var(--kr-muted);
+}
+
+.funnel-step__role {
+  display: block;
+  padding-top: 8px;
+  border-top: 1px dashed rgba(245, 247, 250, 0.12);
+  font-size: 11.8px;
+  line-height: 1.5;
+  color: rgba(245, 247, 250, 0.86);
+}
+
+.funnel-step__role b {
+  color: var(--kr-mint);
+  font-weight: 600;
+}
+
+/* Visual Concept Derivation Strip */
+.derivation-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.derivation-card {
+  padding: 18px 20px;
+  border-radius: 14px;
+  background: linear-gradient(180deg, rgba(24, 16, 56, 0.48), rgba(11, 9, 28, 0.84));
+  border: 1px solid var(--kr-rule);
+}
+
+.derivation-card span {
+  font-family: var(--font-code);
+  font-size: 10.5px;
+  letter-spacing: 0.1em;
+  color: var(--kr-mint);
+}
+
+.derivation-card h3 {
+  margin: 6px 0 8px;
+  font-size: 15px;
+  color: var(--kr-white);
+}
+
+.derivation-card p {
+  margin: 0;
+  font-size: 12.6px;
+  line-height: 1.62;
+  color: var(--kr-muted);
+}
+
+.derivation-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.derivation-pills em {
+  font-style: normal;
+  font-size: 11px;
+  padding: 3px 9px;
+  border-radius: 99px;
+  background: rgba(36, 199, 137, 0.12);
+  border: 1px solid rgba(36, 199, 137, 0.25);
+  color: var(--kr-mint);
+}
+
+@media (max-width: 960px) {
+  .persona-grid,
+  .derivation-grid { grid-template-columns: 1fr; }
+  .funnel-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 640px) {
+  .funnel-grid { grid-template-columns: 1fr; }
+}
